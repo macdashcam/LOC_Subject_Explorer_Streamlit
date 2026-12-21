@@ -1,3 +1,8 @@
+"""Pytest tests for the Subject Explorer's data processing and graph features.
+
+Tests subject normalization, graph construction, topic search, Dijkstra
+pathfinding, Kids Mode filtering, and representative record selection.
+"""
 
 import json
 import pytest
@@ -144,3 +149,21 @@ def test_representative_record_prefers_preview():
 
     assert result["Id"] == "2"
     assert preview_url(result) == "https://example.org/image.jpg"
+
+def test_dijkstra_prefers_lower_cost_path_over_fewer_hops(monkeypatch):
+    """Dijkstra should minimize total edge cost, not simply the number of hops."""
+    g = SubjectGraph([], set())
+
+    # The direct route costs 5. The two-edge route costs only 2.
+    # A hop-based search could incorrectly choose the direct route.
+    adjacency = {
+        "start": [("end", 5.0), ("via", 1.0)],
+        "end": [("start", 5.0), ("via", 1.0)],
+        "via": [("start", 1.0), ("end", 1.0)],
+    }
+
+    monkeypatch.setattr(g, "adjacency", lambda lam: adjacency)
+
+    path = g.dijkstra("start", "end", lam=0)
+
+    assert path == ["start", "via", "end"]
