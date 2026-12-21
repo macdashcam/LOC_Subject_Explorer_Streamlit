@@ -1,0 +1,47 @@
+[HIDE]
+drug
+master
+alcoholic
+alcohol
+gun
+xxx
+supremacy
+hymen
+prostitution
+streetwalking
+crack
+breasts
+homicidal
+unadulterated
+moorish
+
+[CONTEXT]
+negro|This is an outdated historical term for Black people. It is often considered to be offensive today.
+slave|This term refers to a person who was enslaved.
+slavery|Slavery is an important but painful part of American and world history.
+klan|This may refer to a racist organization with a history of violence and intimidation toward non-white people.
+confederate|This term relates to the Confederate States during the American Civil War. The Confederacy fought to maintain the institution of slavery.
+racism|This subject involves discrimination based on race.
+anti-semitism|This means prejudice or hatred directed toward Jewish people.
+terrorist|This term refers to individuals or groups that use violence and intimidation to achieve political aims.
+plantation|This term refers to large farms in the southern United States that historically relied on enslaved labor.
+lynched|This term refers to the act of killing someone without a legal trial usually by a mob. It is associated with racial violence and injustice.
+
+[IGNORE]
+loc
+pnp
+hdl
+inc
+mr
+mrg
+www
+com
+habs
+dlc
+fqc
+fpg
+lc's
+http
+url
+
+[ALLOW]

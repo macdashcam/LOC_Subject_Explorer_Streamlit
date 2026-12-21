@@ -1,0 +1,73 @@
+Notes for review_words:
+maybe limit to nouns- use NLTK toolkit
+
+keep but add context
+word - negro (add context, maybe change to african american)
+slave
+slavery
+klux,1,1,Notes,Within Our Gates
+klan,1,1,Notes,Within Our Gates
+confederate
+racism
+anti-semitism,1,1,Notes,The House I Live In
+
+terrorist,3,2,Notes | Subject_headings | Subjects,"The upper reaches of Frost Bank Tower, a prominent Austin, Texas, skyscraper || View of  Lower Manhattan from the Manhattan Bridge, 2010. Taken at 3 a.m., this "
+plantation,9,4,Notes | Subject_headings | Subjects | Title,"Five generations on Smith's Plantation, Beaufort, South Carolina || Honolua Store & Warehouse, 502 Office Street, Kapalua, Maui County, HI"
+
+NO for kid friendly
+drug,4,3,Notes | Subject_headings | Subjects,"[A nurse hands a cup of methadone to a man in a medical clinic  at 456 C St., N. || Swim for health in safe and pure pools"
+master,8,6,Description | Notes | Subject_headings | Subjects | Title,"The ""Moongate"" at the Riverside International Friendship Gardens in the Mississi || [Civil War envelope showing an eagle carrying an American flag in its claw and a"
+alcoholic,1,1,Notes,"Das liederliche Kleeblatt, oder, lumpaci vagabundi, ""birthday congratulations"" n"
+alcohol,1,1,Description,[Kitchen appliance]
+gun,8,6,Description | Notes | Title,"The Fire on Market Street || John L. Burns, the old hero of Gettysburgh (i.e. Gettysburg), recovering from hi"
+xxx,1,1,Notes,"Official portrait of President Joe Biden, taken in the Library room at the White"
+supremacy,1,1,Description,Our international thanksgiving dinner / J.S. Pughe.
+hymen,1,1,Notes,Be careful near machinery
+prostitution,1,1,Notes,Youngest parader in New York City suffragist parade
+streetwalking,1,1,Notes,Youngest parader in New York City suffragist parade
+crack,1,1,Notes,"[Abraham Lincoln, head-and-shoulders portrait, traditionally called ""last photog"
+breasts,1,1,Notes,Trance and Dance in Bali
+homicidal,1,1,Notes,The Hitch-Hiker
+unadulterated,1,1,Notes,"Wall hat rack at Boettcher Fort Lodge at Park Range Ranch, a working cattle ranc"
+moorish,1,1,Notes,"Loew's Akron, 182 South Main Street, Akron, Summit County, OH"
+
+
+not good noun words?
+fqc,1,1,Notes,The great train robbery
+fpg,1,1,Notes,The great train robbery
+lc's,1,1,Notes,The great train robbery
+lynched,1,1,Notes,Within Our Gates
+until,26,25,Description | Notes | Title,"Cell and crude ""bathroom"" fixtures inside the old Ohio State Reformatory, built  || Bodie Island Light Station, Off Highway 12, Nags Head, Dare County, NC"
+often,26,24,Description | Notes | Title,"An outhouse, or outdoor privy, often the only bathroom facility available to sla || One of several Great Depression-era murals mounted in the World Food Prize Hall "
+came,27,25,Description | Notes | Title,"Free Library of Philadelphia, Passyunk Branch, 1935 Shunk Street, Philadelphia,  || Skiing the Haute Route"
+our,27,18,Description | Notes | Title,The air-serpent / Frank A. Nankivell 1909. || The dragon and juggernaut of speculation as exemplified in gambling in prices of
+next,27,25,Description | Notes | Title,[Modern illustrated sheets with pictorial envelope] || [Unidentified Civil War veteran and unidentified World War I soldier] / Schrieve
+these,40,35,Description | Notes | Title,A.R.C. in Italy. Scores of these little one's are taken in the water daily on th || Dotheboys Hall in session tucked away upstairs over the store. Equipped with ant
+been,50,45,Description | Notes | Title,"Children's folktale contest and old people's birthday party held at Shinsundo St || Ernest Hemingway's home in Havana, Cuba"
+http,838,742,Description | Notes,"Midwife wrapping her kit to go on a call in Greene County, Georgia || A.R.C. in Italy. Scores of these little one's are taken in the water daily on th"
+for,901,607,Description | Notes | Subject_headings | Subjects | Title,"[Florence Nightingale] / H. Lenthall, successor to Mr. Kilburn, 222 Regent Stree || [Marie Brose Tepe, Civil War nurse and vivandière of 27th Pennsylvania Infantry "
+such,25,23,Description | Notes | Title,"De re militari. || Penasco, New Mexico. A boy standing in front of a picture representing ""balanced"
+
+
+eh quality
+several,29,27,Description | Notes | Title,"Josie Caudill cutting pie at neighbor's house where several families are visitin || Kitchen at Shakertown, near Bowling Green, Kentucky"
+here,29,28,Description | Notes | Title,"The Bookman - for sale here; price, 20 cents || Heraldic dragon monument in Lake Havasu City, Arizona"
+lac,38,25,Notes,"Vlyssis Aldrovandi ... Serpentvm, et draconv[m] historiæ libri dvo. || Red Riding Hood"
+aacr,44,44,Notes,"The baby's own Aesop : being the fables condensed in rhyme, with portable morals || Statistical atlas of the United States based on the results of the ninth census "
+many,54,51,Description | Notes | Title,"[  We Live and Laugh: The Nurse. Grey dress, white apron, black heels, and white || Chas. H. Yale's fantastic spectacle, The evil eye, or The many, merry mishaps of"
+url,56,30,Notes,"[Portrait of Dizzy Gillespie, New York, N.Y., ca. May 1947] || [Portrait of Sam Donahue and Hep, Aquarium, New York, N.Y., ca. Dec. 1946]"
+now,64,57,Description | Notes | Subjects | Title,"Nurses at tea || Heraldic dragon monument in Lake Havasu City, Arizona"
+has,114,92,Description | Notes | Title,"An Army nurse wears the Caduceus, the winged staff and serpent of the Medical Co || De re militari."
+that,203,152,Description | Notes | Title,"[Union nurse Clara Barton] / Claflin's Photographic Gallery, 229 Main Street, Wo || An Army nurse wears the Caduceus, the winged staff and serpent of the Medical Co"
+also,318,284,Description | Notes | Title,"[Susie King Taylor, known as the first African American Army nurse] || [Marie Brose Tepe, Civil War nurse and vivandière of 27th Pennsylvania Infantry "
+those,15,14,Description | Notes | Title,De re militari. || They thought I was one of those fire belching dragons
+
+
+switch
+change to "music division" - lc-glb,30,30,Notes,"[Portrait of Dizzy Gillespie, New York, N.Y., ca. May 1947] || [Portrait of Sam Donahue and Hep, Aquarium, New York, N.Y., ca. Dec. 1946]"
+change to "National Photo Company" = npco,33,33,Notes,"Laddie boy's birthday cake, [7/25/22] || Deaf & dumb children of St. Rita's School, Cincinnati, singing Star Spangled Ban"
+change to "geographic" = geog,34,34,Notes,"Soldiers' Home, exterior showing house, Washington, D.C || Ipres. Hôtel de Ville"
+change to "Farm Security Administration Collection" - fsac,38,38,Notes,"On main street of Cascade, Idaho ... || [Main Street, Creede, Colorado]"
+chaNGE to "Harris & Ewing Collection" = hec,52,52,Notes,"U.S. Nurse wins international award. Admiral C. Grayson, chairman of the America || Army and Navy Nurses Memorial"
+change to "George Grantham Bain Collection" = ggbain,83,82,Description | Notes,"Nurses at tea || (Constance Hall) St. Geo. And Dragon, Bryn Mawr"
+
