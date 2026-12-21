@@ -1,3 +1,9 @@
+"""Streamlit interface for the Library of Congress Subject Explorer.
+
+Provides Kids and Adult modes for exploring Library of Congress records
+through subject search, topic discovery, related subjects, and graph paths.
+"""
+
 from pathlib import Path
 import random
 import re
