@@ -215,7 +215,7 @@ Command:
 
 Reported result:
 
-**11 passed in 2.81 seconds**
+**12 passed in 2.81 seconds**
 
 The tests cover:
 - Plural normalization.
@@ -292,6 +292,6 @@ The project currently includes:
 - Random-topic selection.
 - Kids Mode vocabulary filtering and context notices.
 - Representative collection-image selection.
-- A pytest suite with 11 reported passing tests.
+- A pytest suite with 12 reported passing tests.
 
 
