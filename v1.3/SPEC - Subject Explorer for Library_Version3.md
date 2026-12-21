@@ -294,7 +294,7 @@ These properties provide ways to detect errors in graph construction, subject fi
 
 ### 5.1 Behaviors covered by the current pytest suite
 
-The current test suite contains 11 passing tests.
+The current test suite contains 12 passing tests.
 
 The tests cover:
 
@@ -307,6 +307,7 @@ The tests cover:
 - Empty-query behavior.
 - Dijkstra behavior for connected nodes.
 - Dijkstra behavior for disconnected nodes.
+- Dijkstra selects the lowest-total-cost path rather than simply the path with the fewest edges.
 - Kids Mode filtering and context notices.
 - Representative-record selection when preview images are available.
 
