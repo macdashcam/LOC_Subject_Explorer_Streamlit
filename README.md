@@ -2,7 +2,7 @@
 
 An interactive application for discovering subjects and connections across the Library of Congress (LOC) **Free to Use and Reuse** collection.
 
-**Created for:** UMSI 507 – Master's Course  
+**Created for:** UMSI 507 – Master's Course (AI Log, V3 ReadMe, and Spec placed in top folder to fulfill project requirements. Will be removed after grading.)
 **Assignment submission:** `v1.3`  
 **Status:** `v1.3` is the current and most complete version of the project.
 
