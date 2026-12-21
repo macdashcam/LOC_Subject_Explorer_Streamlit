@@ -322,7 +322,7 @@ The distinction is important:
 - BFS finds a path with the fewest edges when edges are treated as unweighted.
 - Dijkstra finds a path with the lowest total edge cost when edge weights are nonnegative.
 
-The algorithm comparison and parameter sweep in Section 3 provide additional design evidence. They should not be confused with the 11 tests currently reported by pytest.
+The algorithm comparison and parameter sweep in Section 3 provide additional design evidence. They should not be confused with the 12 tests currently reported by pytest.
 
 ### 5.3 Limitations and non-guarantees
 
