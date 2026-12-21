@@ -100,6 +100,7 @@ Additional implementation details, design decisions, limitations, and evaluation
 - Python
 - Streamlit
 - NLTK (used for subject-term normalization and processing)
+- Pytest
 - The project files and Library of Congress metadata
 
 ### Setup
@@ -114,7 +115,7 @@ cd LOC_Subject_Explorer_Streamlit/v1.3
 3. Install the required packages:
 
 ```bash
-python -m pip install streamlit nltk
+python -m pip install streamlit nltk pytest
 ```
 
 4. Confirm that the metadata file is available at:
