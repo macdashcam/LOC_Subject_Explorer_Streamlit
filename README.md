@@ -143,7 +143,7 @@ From the `v1.3` directory, run:
 python -m pytest -v
 ```
 
-The current documented test suite contains 11 passing tests covering subject normalization, heading segmentation, graph frequency and co-occurrence, topic matching, Dijkstra path behavior, Kids Mode filtering, and representative-record selection.
+The current documented test suite contains 12 passing tests covering subject normalization, heading segmentation, graph frequency and co-occurrence, topic matching, Dijkstra path behavior, Kids Mode filtering, and representative-record selection.
 
 ## Project Documentation
 
