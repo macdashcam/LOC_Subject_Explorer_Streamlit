@@ -370,8 +370,9 @@ Latest reported result:
 | `test_dijkstra_returns_none_when_disconnected` | Passed |
 | `test_kid_filter_hides_records_and_adds_context` | Passed |
 | `test_representative_record_prefers_preview` | Passed |
+| `:test_dijkstra_prefers_lower_cost_path_over_fewer_hops` | PASSED |
 
-**Reported result: 11 passed, 0 failed.**
+**Reported result: 12 passed, 0 failed.**
 
 ### 6.2 Further useful checks
 
