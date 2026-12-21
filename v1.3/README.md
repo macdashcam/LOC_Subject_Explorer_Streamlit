@@ -25,4 +25,4 @@ If your metadata or review file is elsewhere, update the paths in the app's side
 - Adult Mode uses all input records and the full graph vocabulary. It does not show topic-card photos.
 - Kids Mode applies `kidfilter_words.txt`, excludes `[IGNORE]` terms from topic nodes, and shows up to 1000 topics ranked by frequency. It selects a representative image from an associated record's `Preview_url` when one is available.
 
-The current 500-topic selection is automatic frequency ranking, not yet a manually curated list. Review the generated gallery before treating it as a final child-facing vocabulary.
+The current 1000-topic selection is automatic frequency ranking, not yet a manually curated list. Review the generated gallery before treating it as a final child-facing vocabulary.
